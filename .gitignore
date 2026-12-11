@@ -5,3 +5,6 @@ __pycache__/
 *.pt
 *.safetensors
 models/
+
+catboost_info/
+.ruff_cache/
